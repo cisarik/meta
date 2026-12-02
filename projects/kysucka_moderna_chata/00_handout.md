@@ -1,50 +1,56 @@
-# V24 · Záber sprchy a prenesenie kúpeľne do interiéru na chôdzu
+# V25 · Prenos schválenej kúpeľne do scény na chôdzu
 
 Handout status: provisional  
 Capability profile: Orchestrator  
 Orchestrator session scope: logical-whole  
 Development run identity: kysucka-moderna-chata-reference-visualization  
-Logical whole identity: kysucka-moderna-chata-bathroom-review-and-walk-integration-v24  
+Logical whole identity: kysucka-moderna-chata-bathroom-walk-transfer-v25  
 Author: read-only Master Chat Orchestrator  
 Prepared: 2026-12-02, Europe/Bratislava  
-Destination: `projects/kysucka_moderna_chata/00/24-bathroom-review-and-walk-integration-v24/00_handout.md`  
+Destination: `projects/kysucka_moderna_chata/00/25-bathroom-walk-transfer-v25/00_handout.md`  
 Lifecycle: advisory provisional handout, freeze on opening. Fresh Orchestrator consumes it. Michal owns Meta archival, retention and cleanup.
 
 ## Obnova pre Fresh Orchestrátorku
 
-Obnov kontext z aktuálneho `AGENTS.md`, AP pinu a lokálnych scén. Do `00_notes.md` zapíš Handout Revalidation Record vrátane stavu otvoreného V22. Zosúlaď, kto vedie vizuálne prijatie V22, aby na kúpeľni pracoval jeden aktívny grant. Použi stručný anglický plánovací prompt pre fresh Plannera v natívnom Plan Mode a nadviaž samostatnými, presne ohraničenými grantmi. Výmeny V24 začínajú `01/01`. Pri klientovi bez priameho zápisu urč Orchestrátorku ako vlastníčku uloženia reportu. Worker report začína `### Report for ORCHESTRATOR_CHAT`. Michalovi odpovedaj po slovensky v ženskom rode. Model volí Michal, pre tento rozsah je vhodný Medium.
+Obnov kontext z aktuálneho `AGENTS.md`, AP pinu a lokálnych scén. Do `00_notes.md` zapíš Handout Revalidation Record. V25 preberá prípravu prenosu zo zmrazeného plánu V24 § Grant B. Potvrď platnosť jeho konkrétnych krokov na aktuálnych súboroch. Pri plánovacej výmene použi stručný anglický prompt pre fresh Plannera v natívnom Plan Mode, začni `01/01` a pri klientovi bez priameho zápisu urč Orchestrátorku ako vlastníčku uloženia reportu. Realizačný grant je samostatný, s presnými vstupmi, cestami a allowlistom. Worker report začína `### Report for ORCHESTRATOR_CHAT`. Michalovi odpovedaj po slovensky v ženskom rode. Model volí Michal, pre ohraničený prenos je vhodný Medium.
 
-## Výsledok a hranice
+## Výsledok a akceptácia
 
-Prvým výstupom je nový vzpriamený záber sprchy z presného kandidáta V22. Umožní rozhodnúť o obraze kúpeľne pred jej prenesením. Po Michalovom výslovnom vizuálnom prijatí prenes prijatý obsah kúpeľne do novej odvodeniny ľahkého interiéru V23, samostatne otvoriteľnej v okne. Druhý grant pokryje iba kúpeľňu, jej závislosti a overenie prechodu. Nová štartovacia kamera chodby, dispozičné zmeny schodov, ďalšie izby a exteriér patria do samostatných úloh. Vizuálnu dispozíciu V22 zapíše jeho príslušná Orchestrátorka.
+Vytvor jeden nový súbor na chôdzu, ktorý spája prijatý V23 s prijatým vzhľadom kúpeľne z V22. Cieľová pracovná cesta je `work/v25/kysucka_chata_interier_walk_kupelna_v25.blend`. Uzávierka V24 zaznamenáva Michalovo „Vsetko prijimam“ pre presný PNG a presný zdroj V22. Tým je podmienka vizuálneho súhlasu pre prenos splnená vrátane známeho slabšieho kontrastu odtoku a zakrytej fyzickej hrany skla. Posúdenie V25 sa týka novej odvodeniny, zhody vzhľadu a chôdze. Písomná dispozícia V22 patrí jeho Orchestrátorke. V25 môže nadviazať na doložené rozhodnutie v uzávierke V24.
 
-## Potvrdené východiská
+## Presné východiská
 
-| Podklad | Identita podľa verejných záznamov |
+| Vstup | Cesta a SHA-256 podľa uzávierok |
 |---|---|
-| Prijatá scéna na chôdzu V23 | `work/v23/kysucka_chata_interier_walk.blend`, 288 938 920 B, SHA-256 `1643f8afedb770a0309a88fbc4067a8f37b382382c1ff0c6560dd88e9ddd8696`. Otvorená a prijatá Michalom, štart v obývačke, 1 016 objektov a 19 kolekcií. |
-| Zdroj vybavenia V22 | `work/v22/kysucka_chata_interier_kupelna_v22.blend`, 437 505 909 B, SHA-256 `c5f1768bd8226b98d83c5a7bc7da926e4b14c44793798bd7e6ba2d5ded8eed93`. `implementation-PASS`, vizuálne prijatie otvorené. Pracovné dôkazy `work/v22/bathroom_v22_diff.json` a `work/v22/apply_bathroom_v22.py`. |
-| Ťažký hlavný interiér | `blender/kysucka_chata_interier.blend`, SHA-256 `975e278c3bbd3a6b9e9ffe3d18194b2539c9f10fd25d79e386dfd44270cb62e0`. Archív hlavnej hmoty, s výpočtom v okne mal problémy. |
-| Exteriérová autorita | `work/v20/kysucka_chata_exterier_pivnica_v20_chodnik.blend`, SHA-256 `2121f6f46185c9914dce6944c792f6d032c8fdc7a17eb2728debfdc869881366`. |
-| Prostredie pri uzávierke V23 | Lokálny HEAD `3857e55f7b70fd4b6a0f40174457375f39e9eb57`, Blender 5.3.0 build `02f0899d78e3`. Preferencie Michal po zmene Walk Navigation: `a063c6594ae5e3f423ec6589951732bfb757ad97b7e41af174cbbc70cf2e7522`. Odčítaj aktuálnu hodnotu pre kontrolu zachovania; preferencie vlastní Michal. |
+| Prijatá kúpeľňa V22 | `work/v22/kysucka_chata_interier_kupelna_v22.blend`, 437 505 909 B, `c5f1768bd8226b98d83c5a7bc7da926e4b14c44793798bd7e6ba2d5ded8eed93` |
+| Prijatá scéna na chôdzu V23 | `work/v23/kysucka_chata_interier_walk.blend`, 288 938 920 B, `1643f8afedb770a0309a88fbc4067a8f37b382382c1ff0c6560dd88e9ddd8696` |
+| Prijatý obraz | `work/v24/review/sprcha_vzpriamene.png`, 2 233 349 B, `851a2a4437ebbc78de2ee72d0a7e8e5df21d8cd5967679f1cdd5cba9db7e22c1` |
+| Uložený profil | `work/v24/review/V24_CAM_SHOWER_UPRIGHT.json`, 4 127 B, `b92a450ee532b79cf2357f9f99993e4fe02dedb66279d5e0c416fa18e5fe5fd1` |
+| Zmrazený plán V24 | `01_report_00.md`, 13 197 B, `b4e43fdb4e437b35e7191e0cc597e2528a17830fa969fcc2f51810849c48e36c`. Časť Grant B určuje zoznam dát a porovnania. |
+| Chránený hlavný interiér a exteriér | `blender/kysucka_chata_interier.blend` · `975e278c3bbd3a6b9e9ffe3d18194b2539c9f10fd25d79e386dfd44270cb62e0`; `work/v20/kysucka_chata_exterier_pivnica_v20_chodnik.blend` · `2121f6f46185c9914dce6944c792f6d032c8fdc7a17eb2728debfdc869881366` |
 
-Overený Meta commit je `423c67f271a245a1db47da42767fc64d01e51259`. Master skontrolovala uzávierku V23, zhodu SHA-256 jeho reportu a všetkých šesť archivovaných PNG V22. Verejný archív V23 používa skutočnú cestu `00/23-interior-walkthrough/`. Názov logického celku sa tým nemení. Fyzické lokálne `.blend` súbory a manifesty revaliduje lokálna Orchestrátorka. [Uzávierka V23](https://github.com/cisarik/meta/blob/423c67f271a245a1db47da42767fc64d01e51259/projects/kysucka_moderna_chata/00/23-interior-walkthrough/01_closure.md) · [Realizačný report V22](https://github.com/cisarik/meta/blob/423c67f271a245a1db47da42767fc64d01e51259/projects/kysucka_moderna_chata/00/22-ground-floor-bathroom-v22/03_report_00.md)
+Overený verejný Meta commit je `1b74071e4cb2ee52ced3081f60a40b4e150c1840`. Zhodujú sa SHA-256 zmrazeného plánu aj realizačného reportu V24. Verejný Git obsahuje pôvodné obrázky V22. Prijatý vzpriamený PNG, jeho JSON a oba vstupné `.blend` sú v lokálnom ignorovanom `work/` a overia sa na Michalovom stroji. V24 uzávierka uvádza lokálny projektový HEAD `3857e55f7b70fd4b6a0f40174457375f39e9eb57`. Staršiu hodnotu v úvodnom zázname plánu ber ako historickú. Revaliduj aktuálny stav projektu a AP pin `d7023cf037f6d17885c3ede5c04812c61640da50`. Verejný produktový Git pri kontrole ukazoval `8218cb3a27a247cc73de940462d21f3bebc27f8a`. [Uzávierka V24](https://github.com/cisarik/meta/blob/1b74071e4cb2ee52ced3081f60a40b4e150c1840/projects/kysucka_moderna_chata/00/24-bathroom-review-and-walk-integration-v24/01_closure.md) · [Zmrazený plán V24](https://github.com/cisarik/meta/blob/1b74071e4cb2ee52ced3081f60a40b4e150c1840/projects/kysucka_moderna_chata/00/24-bathroom-review-and-walk-integration-v24/01_report_00.md)
 
-## 1. Záber na vizuálne prijatie
+## Realizácia
 
-- Otvor overený kandidát V22 v čerstvom izolovanom procesnom profile. Pôvodný `V22_CAM_SHOWER` bol 40 mm s rollom 57,8°. Priprav samostatnú vzpriamenú kameru aspoň 35 mm a ulož jej maticu, objektív a fit senzora. Hľadaj čitateľný pohľad zo suchého priestoru alebo od portálu. Skús formát na výšku, ak pomôže obsiahnuť výšku sprchy. Kľúčové je vidieť **spodnú hranu skla, jeho dosadnutie na podlahu, vstup do sprchy a odtok**. Ak sa hlavica do záberu pri vernej mierke nezmestí, nech ju doloží druhý vzpriamený výrez.
-- V22 renderuj s existujúcim vzhľadom, svetlom a nezmenenými materiálovými priradeniami, aby sa dalo posúdiť osadenie, umývadlo, sprcha a matná vložka W01. Pre porovnanie použi rámec V22: snímka 181, Cycles CPU, 64 vzoriek, CPU OIDN Accurate/High a AgX/None; rozlíšenie prispôsob čitateľnosti. Marker snímky 181 pri prepnutí snímky preberá kameru. V pracovnom renderovacom procese po nastavení snímky over skutočnú aktívnu kameru; podľa potreby dočasne deaktivuj väzby markerov v pamäti. Výsledný PNG má mať potvrdenú kameru a viditeľné zvislice.
-- Doruč nový obrázok a presný odkaz na pôvodný pôdorys alebo záber pri dverách. Eviduj hash pôvodného V22, kameru a hash PNG. Review variant môže byť reprodukovateľný z uloženého nastavenia kamery bez nového uloženia celej 437 MB scény. Na prenos treba Michalovo prijatie vizuálu. Ak pripomienka vyžaduje zmenu materiálu alebo geometrie, najprv ju zapracuj v zdrojovej vrstve podľa príslušného grantu a previaž prijatie s novou identitou.
+1. **Over zdroje, priprav odvodeninu.** Prepočítaj hashe V22, V23, prijatého PNG, sidecaru, plánu a chránených súborov. V23 ponechaj ako obnovovací originál. Prípadnú záložnú kópiu a pracovné súbory ukladaj pod `work/v25/`. Dočasný kandidát ulož vedľa cieľového súboru. V22 i V23 otvor v oddelených procesoch Blenderu s izolovanými nastaveniami. Preferencie Michala odčítaj na kontrolu zachovania. Pri uzávierke boli `a063c6594ae5e3f423ec6589951732bfb757ad97b7e41af174cbbc70cf2e7522`. Použi aktuálnu hodnotu.
+2. **Prenes malý, presný súbor dát.** Donor zo zdroja V22 obsahuje len `57_BATHROOM_V22` so 60 objektmi, z toho 53 mesh objektov, päť kamier a dve svetlá, plus štyri materiály bez používateľa v tejto kolekcii. Over závislosti a vlož lokálne cez Append s `link=False`. `V22_Graphite | satin` sa prenesie cez kolekciu. Ostatné štyri materiály pripoj výslovne. Svetlo zrkadla a večerné svetlo zachovajú schválené uložené stavy. Chráň transformácie skrinky, matnej vložky W01, obálok WC, umývadla a sprchy, puzdier a portálu. [Blender Link & Append](https://docs.blender.org/UATEST/manual/en/dev/files/linked_libraries/link_append.html)
+3. **Znovu priraď päť materiálov na pôvodných objektoch.** Porovnaj meno objektu a jeho meshu, svetovú transformáciu, rozmery a pôvodný slot s V23. Zmeň iba objektový slot `OBJECT`. Over, že sloty zdieľanej geometrie, steny, portál a W01 si zachovali pôvodné materiály. Pri kolízii mena alebo odlišnej geometrii preukáž príčinu pred zápisom.
 
-## 2. Prenos prijatého vzhľadu do kópie na chôdzu
+| Objekt V19 | Schválený materiál V22 |
+|---|---|
+| `V19_Shower_Stone` | `V22_Shower \| honed mineral tray` |
+| `V19_Shower_Glass` | `V22_Shower \| clear glass` |
+| `V19_Shower_Glass_Foot` | `V22_Graphite \| satin` z kolekcie |
+| `V19_Basin_porcelain` | `V22_Basin \| satin white glaze` |
+| `V19_Bath_Mirror` | `V22_Mirror \| silvered glass face` |
 
-- Vytvor nový kandidát napríklad `work/v24/kysucka_chata_interier_walk_kupelna_v24.blend` z presného V23. Existujúci V23 je kontrolný predobraz a obnovovací bod. Zdroj V22 čítaj v izolovanom pozadí. Do kandidáta vlož lokálne dáta z `57_BATHROOM_V22` vrátane potrebných materiálov, textúr, objektov, ovládačov a svetiel podľa diffu. Prever skutočný zoznam závislostí a zaznamenaj dôvod každej prinesenej skupiny. Použi miestne dáta po Append a kontroluj nulový počet externých knižníc. Pri mapovaní existujúcich referencií použi mená a overené transformácie, aby nevznikli skryté dvojníky.
-- **Prenes aj päť priradení mimo novej kolekcie.** Report V22 uvádza objektové materiálové priradenia na `V19_Shower_Stone`, `V19_Shower_Glass`, `V19_Shower_Glass_Foot`, `V19_Basin_porcelain` a `V19_Bath_Mirror`. Aplikuj schválené materiály lokálne na zodpovedajúce objekty V23 a over ich skutočné priradenie po otvorení. Zachovaj zameranú skrinku, matnú vložku W01, obálky WC, umývadla a sprchy aj existujúce puzdrá a portály. Spoločné mesh materiály stien a okna ostávajú chránené. Porovnaj vzhľad kúpeľne z rovnakej kamery. Pri W01 over matnú vložku aj lokálne denné a večerné svetlo. V23 má odlišné okolie za oknom, preto môže mať odlišné odrazy.
-- **Posudzuj ľahký interiér v okne.** Porovnaj proti presnému V23 prítomnosť oboch schodísk, štartovaciu kameru, vstup do kúpeľne a aktuálny priechod do B1 a na galériu. Potvrď zachovanie vypnutého prepočtu 392 bevelov a 135 weighted normals v náhľade a pôvodných nastavení 403 existujúcich Geometry Nodes. Over, že nové dáta nepriniesli späť plot, les, lúku, vonkajšie schody ani ďalšie odstránené vrstvy. Plne samostatné otvorenie prever v novom procese. Plynulosť over krátkym prechodom v okne s Michalom, prípadne zmeraj porovnateľný čas s V23, ak sa objaví spomalenie. Uzávierka V23 doložila používateľské prijatie; historickú hodnotu FPS neuvádza.
-- Odovzdaj dátovú identitu výsledku, zoznam zmien, dôkaz o samostatnom otvorení, stav oboch trás a porovnávacie obrázky. Pracovnú kópiu označ pre Michala ako ďalšiu verziu na chôdzu až po akceptácii. Zálohám a dokladom urč presné miesto. Dočasné kópie možno upratať po prijatí a potvrdení obnovy. Git ostáva Michalovi.
+## Overenie a odovzdanie
 
-[Pôvodné obrázky V22](https://github.com/cisarik/meta/tree/423c67f271a245a1db47da42767fc64d01e51259/projects/kysucka_moderna_chata/00/22-ground-floor-bathroom-v22/renders) · [Blender Link & Append](https://docs.blender.org/manual/en/3.6/files/linked_libraries/link_append.html)
+- **Dáta po otvorení.** Pri nezmenenom východisku očakávaj 1 076 objektov, 20 kolekcií a nula externých knižníc. Skontroluj 60 prenesených objektov a päť objektových priradení. Porovnaj existujúce objekty a konfiguráciu podľa mien s V23 vrátane vypnutia 392 bevelov a 135 weighted normals v náhľade a zachovania nastavení 403 Geometry Nodes. Potvrď vnútorné schody B1 aj schody na galériu, štart `Záber 07 | Obývačka a krb`, markery a chránené obálky. Povolený prírastok je súpis donora, takže les, lúka, plot, terén a vonkajšie schodisko zostávajú v exteriérovej vetve.
+- **Očami aj v pohybe.** Použi už schválený PNG V24 ako predobraz. V novej scéne vyrenderuj rovnaký 35 mm pohľad podľa lokálneho JSON zo snímky 181 a potvrď skutočnú kameru po vyhodnotení markeru. Porovnaj sprchu, sklo a jeho pätku, vstup, odtok, materiály a svetlo. Rovnakým pohľadom W01 over matnú vložku s denným a večerným svetlom podľa Grant B. Odlišné okolie V23 môže zmeniť odrazy, preto over najmä súkromie, obálky a priradenia. V otvorenom okne s Michalovými súčasnými preferenciami stačí krátky prechod obývačka → kúpeľňa, do B1 a na galériu. Historické FPS pre V23 nebolo merané. Prípadné spomalenie porovnaj s V23 v rovnakom prostredí.
+- **Konečná cesta.** Po kontrolách ulož kandidáta na dohodnutú V25 cestu a otvor presne tento súbor v novom izolovanom procese. Zaznamenaj hash, počet bajtov, výsledky porovnaní, používateľskú skúšku a obnovovaciu cestu na V23. Doklady spotrebuje Orchestrátorka pred uzávierkou. Dočasný donor možno upratať po akceptácii a kontrole obnovy. Git zostáva Michalovi. Štart v chodbe, úpravy schodov, ďalšie izby a exteriér majú vlastné celky.
 
 ```text
-Run entry: 24 | kysucka-moderna-chata-bathroom-review-and-walk-integration-v24 | provisional | depends on: kysucka-moderna-chata-interior-walkthrough-v23, accepted visual result of V22 | handout: projects/kysucka_moderna_chata/00/24-bathroom-review-and-walk-integration-v24/00_handout.md | evidence: proposed upright shower review, then bounded local transfer of the accepted V22 bathroom into a derivative of the accepted V23 walk scene
+Run entry: 25 | kysucka-moderna-chata-bathroom-walk-transfer-v25 | provisional | depends on: kysucka-moderna-chata-bathroom-review-and-walk-integration-v24 | handout: projects/kysucka_moderna_chata/00/25-bathroom-walk-transfer-v25/00_handout.md | evidence: use accepted V24 still and V22 source with the frozen Grant B to transfer the bathroom into a verified V23 walk derivative
 ```
