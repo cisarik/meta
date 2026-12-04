@@ -1,0 +1,42 @@
+# V30 donor meadow and forest edge
+
+## Owned copy and transfer footprint
+
+After an explicit implementation grant, recheck the read-only gates and copy the pinned sky sibling to `work/v30/kysucka_chata_interier_walk_luka_v30.blend`. Put the active transfer in `60_VIEW_V30_DONOR`. Import local IDs from the exact V20 donor and keep zero external Blender libraries. Existing V29 cottage, glazing, interior, path, world, lamps and cameras remain the scene context.
+
+Use the portal through the two east panes to select source points. The measured candidate origins span `X=[14.3125,339.4931]`, `Y=[-208.9613,216.7351]` m. Use `X=[14.30,340]`, `Y=[-210,218]` m as the outward-rounded transfer bounds. The west side meets the cottage and its retained grade cut. North and south of the envelope are the oblique flanks of the donor valley, and `X=340` is the donor’s east limit. The envelope covers the full A–A2 move and gallery. The entrance faces +Y. Interior partitions hide the east window during the early part of the approach. Include the approach projection once the viewer turns east rather than extending the transfer through those walls.
+
+Reproduce the selection with A, A2, Gallery, +X eyes at `X=7.875, 8.5, 9.5, 10.5, 11.5` and `Y=5.212, Z=2.051`, and +X eyes at `X=12.2, Z=2.051`, `Y=2.9, 3.4, 3.9, 4.4, 4.9`. Use the 28 mm frame and both openings for Gallery. For each cloud, expand its point test by the maximum local horizontal prototype radius times the largest absolute stored scale component plus 0.12 m. Extend the point vertically by the maximum prototype Z times that scale. Keep the union intersecting the frame and projected pane opening, using the original pane profiles. These are conservative inclusion tests. Preserve complete plants at the envelope edges.
+
+## Source-to-copy mapping
+
+For each row, copy the exact source carrier and its mesh as `V30_<source object name>` and `V30_<source mesh name>`. Counts show **stored in donor → selected source rows before deduplication**. All listed carriers have identity `matrix_world`. Preserve point positions, prototype index, Euler rotation, XYZ scale, attributes and original point order. Preserve existing point IDs or materialize the original source index as the stable ID where a seeded selection currently depends on implicit index. Verify identical branch selections for retained source rows. Use native instances.
+
+| V20 source objects / point datablocks | Counts | Material Preview sources |
+|---|---:|---|
+| `V11_CORE_GRASS_V06_LAWN_` tiles `+001_+000`, `+001_+001`, `+001_-001`, `+002_+000`, `+002_+001`, `+002_-001`. Mesh names append `_POINTS`. | `224→218`, `642→33`, `731→3`, `259→259`, `304→101`, `231→37` | `V09_MASTER_LAWN_RENDER` |
+| `V11_CORE_GRASS_V07_MASK_MEADOW_+000_+000` and `…_+000_-001`. Mesh names append `_POINTS`. | `1125→353`, `1357→146` | `V09_MASTER_MEADOW_RENDER` |
+| `V18_LUKA_PORAST_NEAR` / `V18_LUKA_PORAST_NEAR_POINTS \| hustejšia lúka` | `91650→18222` | 18 near viewport forms, paired render masters selected only in render |
+| `V17_GROUND_COVER_POINTS_V20` / `V17_GROUND_COVER_POINTS_POINTS_V18_V18_V18` and `V18_ECOTONE_GROUND` / `V18_ECOTONE_GROUND_POINTS` | `219471→63791`, `139117→10524` | `V17_GROUND_COVER_RENDER`, `V18_ECOTONE_MODELS` with source masks |
+| `V18_BASIN_CONIFERS` and `V18_BASIN_BROADLEAVES`. Mesh names append `_POINTS \| zmiešaný les`. | `2544→448`, `2550→455` | Six conifer and four broadleaf preview masters, with native render counterparts |
+| `V18_MEADOW_SPECIMENS` and `V18_MEADOW_SHRUBS`. Mesh names append `_POINTS`. | `8→2`, `68→20` | `V18 náhľad \| V17_BROADLEAF_RENDER.001`, `V18 náhľad \| V18_MASTER_SHRUBS_RENDER.002` |
+| `V18_MEADOW_TALL_GRASS`, `V18_SPRING_FLOWERS`, `V18_SPRING_SHRUB_BELT`. Mesh names append `_POINTS`, with `.001` on the flower mesh. | `3010→814`, `4820→1344`, `2250→618` | `V18_MASTER_MEADOW_TALL_GRASS`, `V18_MASTER_SPRING_FLOWERS`, `V18 náhľad \| V18_MASTER_SHRUBS_RENDER` |
+| `V16_SHOULDER_POINTS`, `V17_BOTANICAL_POINTS`, `V17_TRAIL_EDGE_POINTS`. Mesh names append `_POINTS`. | `2903→265`, `175→57`, `243→94` | `V16_MASTER_SHOULDER_RENDER`, `V17_BOTANICAL_RENDER`, `V17_TRAIL_EDGE_RENDER` |
+
+Use the donor group links to resolve render masters and material dependencies by identity. Retain the native `Is Viewport` branches and their point IDs. Keep prototype collections off the visible scene tree. Preserve packed image bytes and source UVs. Keep V29’s filtered carrier rows outside the transfer and retire overlapping rows on the copy using per-carrier position, prototype, rotation and scale keys. Keep the nine V29 V13 clouds for their existing render role, with the modifier disabled in the walk to match the donor. Leave V29 stones, litter and the trail in place. Omit the unproven middle/far meadow populations and the full donor terrain and forest populations.
+
+## One ground surface
+
+Adopt `V29_TERRAIN_NEAR` and `V29_TERRAIN_FAR` in the owned collection. The near mesh has 33,839 vertices and 66,898 polygons. All 66,865 of its upward triangles matched `V11_TERRAIN_NEAR_V20_mesh` at `10⁻⁵ m` coordinate quantization. It is the derived cut. The exact donor near mesh is absent from V29. The far mesh has 45,026 vertices and all 88,635 upward triangles matched `V11_TERRAIN_FAR` after shell rejection. These surfaces stay visible at their existing elevations. Placing the donor near or far sheets over them would z-fight.
+
+Add `V30_TERRAIN_EXTENSION` from the upward faces of `V11_TERRAIN_EXTENSION` / `V18 Basin terrain extension`, 474,449 vertices and 947,537 source polygons. Keep faces with world normal `Z>0.4` whose XY bounds intersect the transfer rectangle and whose vertices are not all outside either side of the apron. At world `X=x`, the apron is bounded by `Y=2.4-(36/56)(x-7.875)-2` and `Y=5.212+(36/56)(x-7.875)+2`. This selected 181,682 source triangles before checking overlap at the join. Keep complete source triangles and donor UVs. Remove duplicate boundary faces on the extension side and validate continuous support across its join to V29 far. Stop promotion for any exposed crop edge, hole or overlapping visible surface.
+
+Preserve the existing east transition between near and far. At `Y=5.212`, near ground at `X=41.85` measures `Z=3.222`, and far ground at `X=42.10` measures `Z=3.374`. The floor stays `Z=0.451`, grade at the cottage stays `Z=-0.055`, and the 506 mm step stays in place. Compare each transferred root to its donor support, including the measured embedded origins.
+
+## Cold acceptance
+
+Save only the new copy. Cold-open it on the workstation. Put three matched pairs in a new `work/v30/review/` directory, V29 `east_a.png`, `east_a2.png`, `gallery.png` on the left and cold V30 captures on the right. Match the exact eyes, 28 mm projection, 1054 × 689, V29 world and lights, and Material Preview. Check alignment on the preserved window frames. Require readable lawn texture and height in A and A2, meadow through all three eyes, and an identifiable forest edge and slope. Confirm the absence of white and warm disks and pane-wide grain.
+
+Time the same Material Preview walkthrough twice per cold-opened file on this machine. Record the route once on V29 from the saved entrance through the living room to A, then to A2 and up to Gallery. Replay the same route and display size on V30. Record time to first responsive frame, median and 95th-percentile frame time, longest stall, available RAM and GPU/VRAM usage. Use **2× V29’s 95th-percentile frame time or a new stall over 1 s** as the planning stop threshold. If it trips, withhold promotion. Keep the full donor clouds, extra tiled meadow and any heavier viewport arm out while the paired evidence is reviewed. Any density or scale change requires a separate image-and-timing decision.
+
+Recheck both source hashes, saved product hash, preferences hash, zero external libraries, and cold packed-image readback. Preserve frame 181, `Záber 07 | Obývačka a krb`, the eight camera markers, and the saved Layout entrance reconstructed at `(7.875, 0.45, 2.051)`, lens 44 mm. Preserve the 66-polygon fire, fire light 110, pendant 70 and fire spill 22. Pendant and spill keep camera and glossy visibility off. Preserve Cycles `V15 world surface`, Eevee `V29 Walk World Surface` and all nine clear material assignments. The nine are both G01/G02 originals, both visible east replacements, `V10_FRONT_GLAZING_glass`, and `W01_glass` through `W04_glass`. Both G01/G02 originals stay hidden. Michal’s actual walk after a cold open is the acceptance gate.
