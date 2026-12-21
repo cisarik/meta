@@ -26,12 +26,19 @@ Revised           2026-11-08, after AP d7023cf037f6d17885c3ede5c04812c61640da50 
                   was published: the §0.0 restart sentence was corrected and §7, the
                   disposition record of every entry, was appended. The D-01..D-21, D-03b
                   and D-17b bodies are unchanged.
-Defect count      TWENTY-ONE, plus D-03b and D-17b.
+Revised           2026-12-21, D-22 and D-23 added by the ORCHESTRATOR of Ada Accumulation
+                  (`ada-accumulation-ap-bootstrap`) from AP pin
+                  d7023cf037f6d17885c3ede5c04812c61640da50 and the direct Meta trace
+                  implementation of that bootstrap. The earlier entries and §7
+                  disposition are unchanged.
+Defect count      TWENTY-THREE, plus D-03b and D-17b.
 Written by        the ORCHESTRATOR of Libre Tiles logical wholes 13/00 and 15/00
 Governing AP pin  9c5cc44f8b6c92dd56ad2427d13223d7d59c5656   (.ap gitlink of /home/agile/Projects/libretiles)
 Evidence scope    Measured inside Libre Tiles logical wholes 13/00 and 15/00;
                   D-17b, D-19, D-20 and D-21 measured inside Kronika era 01
-                  (2026-11-07..08), AP pin 73e20ef.
+                  (2026-11-07..08), AP pin 73e20ef. D-22 and D-23 measured in
+                  Ada Accumulation `ada-accumulation-ap-bootstrap`
+                  (2026-12-20..21), AP pin d7023cf.
 Consumer          a future Orchestrator or Cooperator running an AP protocol-update task
 Retention         until each defect is either fixed in AP or explicitly rejected with a reason
 Cleanup owner     the COOPERATOR
@@ -68,6 +75,16 @@ before its terminal notice. The Orchestrator reads the report from the trace;
 the Cooperator is never a copy-paste courier. This is D-17, D-17b, and D-20.
 A prompt that says "report in session only" is an exceptional Cooperator
 choice, not the default.
+
+**The trace-repository autonomy rule (D-22/D-23).** When an external trace is
+activated, the Orchestrator and assigned Workers should be the normal direct
+persisters of trace artifacts and, under an exact trace-repository Git grant,
+of their paired archival. The Cooperator should not be a file or Git courier by
+default. File persistence and trace Git archival remain separate, bounded
+authorities; neither grants project repository publication, deployment,
+credentials, or standing authority. Until this is adopted into AP, record the
+exact file and trace Git grants in each delivery record and record any
+intentional Cooperator courier choice.
 
 **The prompt-satisfiability check is mandatory in every prompt.** D-19 names
 the four comparisons: validation versus positive authority, routing completeness,
@@ -176,6 +193,10 @@ D-20  "read-only" conflates repository, host, and trace authority; a read-only W
       required to write its terminal report to the trace
 D-21  AP maintenance has no standing owner or bootstrap instruction; the defect backlog is
       optional, so the same lesson is re-explained across projects
+D-22  trace persistence stops at the report file; Orchestrator prompts, notes, handouts,
+      revalidation, closure and acceptance artifacts still have no direct-persistence default
+D-23  trace Git archival and bounded Worker Git autonomy have no default lane separate from
+      project publication; trace repositories drift and the Cooperator remains a Git courier
 ```
 
 ⚠ **My intuition about which of these matter most**, stated plainly and separately from the
@@ -1644,6 +1665,254 @@ the Cooperator's authority to change the canonical AP repository.
 
 ---
 
+## D-22 · Trace persistence stops at the report file — Orchestrator-authored trace artifacts still lack a direct-persistence default
+
+### The defect
+
+AP `d7023cf` adopted the direct-write default for the **Worker terminal
+report**. It did not complete the same reasoning for the rest of the activated
+trace. In normal AP work the Orchestrator must persist:
+
+- the exact issued Worker prompt;
+- per-whole `00_notes.md` entries and handout revalidation records;
+- opening/closing handouts and `xx_closure.md`;
+- acceptance, phase-result, and disposition evidence when trace-local storage
+  is activated;
+- the exact pairing context needed to archive a prompt with its outcome.
+
+Under the current workflow these are often shown in chat or declared as
+"downloadable" and then left for the Cooperator to save into the trace
+repository. The Cooperator becomes a file courier for Orchestrator-authored
+artifacts even when the Worker writes its own report. The result is delayed
+trace creation, missing opening notes, inconsistent filenames, and
+project-owned rules that have to reinvent the trace workflow per consumer.
+
+### Evidence — Ada Accumulation bootstrap (`ada-accumulation-ap-bootstrap`)
+
+Measured at AP pin `d7023cf037f6d17885c3ede5c04812c61640da50`:
+
+1. The Orchestrator prepared the initial `01_planning_00.md` prompt, the
+   revalidation record, and the later implementation prompt, but the initial
+   workflow assigned prompt persistence to the Cooperator. The Cooperator
+   manually saved prompt and report files into the local Meta checkout.
+2. `00_notes.md` was not persisted before the first Planner prompt. It was
+   later authored by the Orchestrator and supplied as exact text, leaving a
+   recorded opening-notes gap.
+3. Manual file plumbing produced observable artifact-quality defects:
+   - `01_report_00.md` stored a plan narrative rather than the required
+     standard terminal report;
+   - `01_implementation_02.md` stored a chat wrapper with fenced prompt text
+     instead of the exact issued prompt;
+   - `01_report_02.md` was a byte-identical duplicate of the earlier completion
+     report (`01_report_01.md`) with coordinates `01/02`, not the required
+     `01/03` implementation report.
+4. After the Cooperator explicitly instructed direct Meta persistence, the
+   Orchestrator wrote `00_notes.md` and `02_implementation_00.md` directly, and
+   the assigned Worker in fresh session `02/01` direct-wrote the exact
+   `02_report_00.md` successfully. The Worker report was valid, hashed, and
+   read back, with no Cooperator file copy needed.
+5. The approved project-owned `AGENTS.md` rules had to be rewritten during the
+   bootstrap to say that the Orchestrator persists prompts/notes and the
+   assigned Worker persists its terminal report. That consumer-local amendment
+   is evidence of a missing universal workflow rule, not a product decision.
+
+### Why AP permits this
+
+RF-19's direct-write default is explicitly scoped to the **assigned Worker's
+terminal report** and to a Planner preparing its exact received prompt. It does
+not state that an Orchestrator with trace-checkout access directly persists
+its own prompts, notes, handouts, revalidation, closure, or acceptance records.
+The common delivery record can name persistence owners, but there is no default
+that makes the Orchestrator the normal persister of Orchestrator-authored trace
+artifacts. Without that default, "prepared as a downloadable file" is
+indistinguishable from "persisted in the trace", and the Cooperator is again
+the fallback courier.
+
+The gap is especially costly in Cooperator-mediated workflows: the Cooperator
+may be the only actor with the trace checkout open, yet the artifact was
+authored by the Orchestrator. Copying it is mechanical plumbing, not a material
+human decision.
+
+### Proposed fix
+
+1. **Complete the direct-write default for all trace artifacts.** When an
+   external trace is activated and the Orchestrator has access to the trace
+   working copy, default to:
+   - Orchestrator persists the exact issued prompt, notes entries, revalidation
+     records, handouts, closure, and applicable Orchestrator-authored evidence;
+   - assigned Worker persists the exact terminal report (existing `d7023cf`
+     rule);
+   - Cooperator manual relay remains an explicit fallback for missing
+     capability or explicit Cooperator selection, not the default.
+2. **Make the delivery record authoritative and complete.** Every prompt
+   delivery record names:
+   - the exact prompt and report destinations;
+   - `Prompt persistence owner` and `Report persistence owner`;
+   - whether the Orchestrator or Worker has direct-write capability;
+   - any relay basis, exact path, and collision/readback checks.
+3. **Apply the same RF-19 safety invariants to Orchestrator writes.** Exact
+   path authority, no symlink escape, no overwrite of existing artifacts, no
+   reconstruction of unavailable bytes, readback before relying on persistence,
+   public-safe content, and preservation of historical provenance.
+4. **Keep Orchestrator trace persistence separate from task authority.** Writing
+   `00_notes.md` or a prompt does not grant the Orchestrator project, Git,
+   publication, or closure authority beyond its current role and grant.
+5. **Consumer rules need only point to the activated trace grammar.** A project
+   should not need to invent a sentence such as "Orchestrator persists prompts;
+   Worker persists reports" in every `AGENTS.md`; it should be the AP/Meta
+   default once trace persistence is activated.
+
+### Honest limits
+
+- One bootstrap witness shows the friction most clearly; the same pattern is
+  present in earlier Meta traces previously recorded under D-17/D-17b/D-20.
+- A Client that cannot write the trace must still be allowed to return exact
+  content for a named capable persister. The default must be capability-aware.
+- Orchestrator trace writes remain historical evidence and never become AP or
+  project authority.
+- This does not authorize arbitrary filesystem writes; the trace path and
+  lifecycle remain bounded.
+
+---
+
+## D-23 · Trace Git archival and bounded Worker Git autonomy have no default lane separate from project publication
+
+### The defect
+
+Even after D-17/D-20/D-22 make the files land in the trace directory, AP has no
+complete, autonomous **trace-repository Git lane**. The Cooperator remains the
+default Git actor for the trace repository, while the project repository has
+separate exact Git rules aimed at source/publication. This creates three
+recurring costs:
+
+1. **Unarchived trace pairs.** A prompt and report exist as working-tree files,
+   but the required first-add-together commit is left for the Cooperator. The
+   trace can stay untracked or dirty for a whole logical whole.
+2. **Stale or diverged trace checkouts.** A long-lived local trace clone can be
+   behind a public trace branch. In this bootstrap the local Meta checkout was
+   at `bb274bdd179e1038da0d3679fea214dd81128fe4`, while the observed public
+   `cisarik/meta` `main` was
+   `139ba143cfb3490289290749625a9661eff76f9e`, 30 commits ahead. Without an
+   authorized fetch/fast-forward/commit/push lane, the Orchestrator could only
+   write files into the stale checkout and leave archival unresolved.
+3. **A needless human Git hop for Workers.** Workers can lawfully be granted
+   exact Git authority, but ordinary implementation envelopes and trace
+   deliveries still default to "Worker stages, Cooperator commits". The
+   Cooperator spends attention on mechanical Git steps instead of direction,
+   review, and material decisions. The user's explicit request in Ada
+   Accumulation was for Workers to have the same bounded Meta/Git autonomy so
+   development is not slowed by manual plumbing.
+
+### Evidence — Ada Accumulation bootstrap and the wider Meta archive
+
+- The accepted Worker session `02/01` was authorized to stage five project
+  paths but explicitly prohibited from commit/push; the local root commit was
+  then performed by the Cooperator as a separate manual hop. The commit itself
+  is valid and public equality was later observed, but the workflow is slower
+  and produces an extra authority boundary for every bootstrap.
+- The assigned Worker direct-wrote `02_report_00.md` to the exact local Meta
+  destination and the Orchestrator wrote `02_implementation_00.md` and notes,
+  yet all Meta artifacts remained untracked because no trace Git grant existed.
+- The local Meta branch was 30 commits behind the public branch. Without
+  fetch/fast-forward/commit/push authority, autonomous file persistence cannot
+  satisfy the Meta requirement that prompt/report pairs be first-added together
+  in one commit after the report exists.
+- Earlier D-17/D-17b evidence already measured the Cooperator's manual courier
+  burden. The Ada bootstrap shows the next layer: even correct direct-written
+  files require an unassigned Git step, so the human remains the courier at the
+  repository boundary.
+- The Cooperator's explicit instruction in this whole was: "ukladaj
+  automaticky do meta repa ... nech riesia meta repo autonomne" — the intended
+  outcome is autonomous trace file and Git work by Orchestrators/Workers, not
+  merely better chat text.
+
+### Why AP permits this
+
+- AP's Git rules are conservative and correct: every Git write needs exact
+  task-specific authority, and publication remains distinct from
+  implementation. But the protocol does not provide a separate, explicit
+  **trace-repository Git authority** record, nor a default owner for the
+  prompt/report first-add commit.
+- Meta's own README says that in ChatOrchestrator workflows Meta Git operations
+  belong to the Cooperator. That convention protects the trace, but it also
+  makes the Cooperator a permanent Git courier whenever the trace is active.
+- The existing `Git publication owner` field in the delivery record names an
+  actor; it does not define the operations, repository boundary, divergence
+  handling, or which actor may fetch/fast-forward/commit/push a trace pair
+  without granting project publication.
+- Generic project Git authority and trace Git authority are not distinguished:
+  a Worker may be allowed to commit project files but not touch the trace, or
+  allowed to write a trace report but not archive it. The axes are entangled.
+
+### Proposed fix
+
+1. **Add a first-class trace Git authority lane**, separate from project
+   repository/publication authority. Every activated trace delivery record
+   names an exact `Trace Git publication owner` (and the exact trace repo root,
+   remote, branch, and allowed operations).
+2. **Default the trace archive owner to a capable direct participant**:
+   - Orchestrator owns archival of Orchestrator-authored prompts, notes,
+     revalidation, closure, and completed prompt/report pairs when it has the
+     trace checkout and exact Git grant;
+   - assigned Worker may be granted exact pairing/commit/push for its own
+     completed pair after the report exists when its client permits and the
+     prompt states the exact paths;
+   - Cooperator is the fallback when neither capable actor has the grant or
+     when the Cooperator explicitly chooses to retain Git control.
+3. **Define the safe trace Git operations**:
+   - read/status/remote verification;
+   - fetch plus fast-forward-only integration of the trace branch (never reset,
+     merge with unreviewed changes, rebase published history, or force);
+   - path-scoped `git add -- <exact prompt/report/notes paths>` (no `git add .` or
+     `-A`);
+   - one commit after the outcome exists, first-adding prompt and report
+     together in the same commit;
+   - normal non-force push to the declared trace branch when authorized;
+   - direct public readback of commit/ref equality.
+4. **Fail closed on trace divergence**: dirty unrelated owner work, untracked
+   path collisions, non-fast-forward public state, authentication failure,
+   missing credentials, or unknown remote stops archival without rewriting
+   history or selecting a guessed path.
+5. **Allow bounded project Git preauthorization for implementation Workers**
+   as a first-class optional envelope:
+   - when the Cooperator has already approved the exact implementation slice,
+     commit subject, and (optionally) non-force push target, the Worker may
+     perform the local commit and, if explicitly authorized, the normal push
+     after all gates and public readback;
+   - no force push, history rewrite, tag, configuration change, or widening of
+     the path allowlist;
+   - the Cooperator retains authority to withhold or require separate
+     publication approval where the material risk demands it.
+6. **Update prompt satisfiability** to compare:
+   - project mutation allowlist;
+   - trace file persistence paths/owners;
+   - trace Git owner and exact operations;
+   - project Git owner/commit/push authority;
+   - remote/root/branch identity and readback requirements.
+   A prompt must never leave the pair unarchivable because no actor owns the
+   trace commit.
+7. **Keep constants explicit and public-safe**: no secrets, personal data, or
+   private paths in trace commits; trace visibility remains declared.
+
+### Honest limits
+
+- Trace repositories are optional and can be private or hosted differently; the
+  lane must be configuration-driven, not a hardcoded path or vendor.
+- Granting a Worker trace Git authority is still an exact bounded grant; it
+  does not create standing authority, credentials, or project publication
+  rights. Destructive history operations and force pushes remain prohibited.
+- Local trace clones may be behind or have unrelated uncommitted work; the
+  correct behavior is safe fast-forward plus path-scoped archival or a stop,
+  not automatic repair or guessed recovery.
+- Some clients cannot access the trace repository or Git credentials. The
+  fallback to a named capable persister remains valid and must be stated
+  explicitly in the delivery record.
+- This does not erase the Cooperator's ownership of material publication,
+  production, accounts, credentials, or security decisions; it removes only
+  routine file and trace-Git plumbing from the Cooperator path.
+
+---
+
 ## 3. The workflow this session converged on, as a candidate AP shape
 
 ⚠ This section is **not** a defect. It is the positive form of D-01, D-06, D-07 and D-09, written out
@@ -1738,6 +2007,9 @@ D-17b/D-20  make report direct-write the default; separate repository, host and
 D-19        add the four-line prompt satisfiability check to the readiness review.
 D-21        add the standing AP-maintenance instruction to the Orchestrator
             bootstrap and to AP_DESTILLED.md.
+D-22/D-23   complete trace persistence for Orchestrator-authored artifacts and
+            add a bounded trace-Git + Worker-Git autonomy lane so the Cooperator
+            is not a file/Git courier. Use the ready-to-use seed prompt in §8.
 ```
 
 ## 5. Honest limits of this document
@@ -2024,3 +2296,160 @@ The §6 checklist above is historical. Its §6.2 field block (`Report author`,
 `Report persister`, `Report persistence`, `in-session-only`) was not adopted, as
 D-17b and D-20 record, and its §6.3 restart bullet is superseded by the corrected
 §0.0 sentence and `AP.md#consumed-coordinates`.
+
+---
+
+## 8. Ready-to-use seed prompt — self-generating handout for the AP trace and Git autonomy upgrade
+
+This is a **proposed Cooperator seed prompt**, not AP authority and not a Worker
+grant. It is written so the receiving Orchestrator creates its own opening
+handout and notes from the current repositories and `AP_DEFECTS.md`, instead of
+making the Cooperator pre-author a handout or re-explain D-22/D-23. Verify all
+placeholders against current repository state before use.
+
+````markdown
+# AP Upgrade — Trace Repository Autonomy and Bounded Git Lane
+
+You are the ORCHESTRATOR for the next canonical Analytic Programming upgrade
+logical whole. This seed opens a fresh Orchestrator session; it grants no
+implementation, repository, Meta Git, publication, deployment, credential, or
+account authority. Begin read-only and preserve all current owner work.
+
+Capability profile: Orchestrator
+Orchestrator session scope: logical-whole
+Logical whole identity: ap-trace-and-git-autonomy-upgrade
+Development run identity: not-applicable
+Phase: Restoration / Orchestrator opening
+
+## 1. Required reading and source order
+
+Read in this order and verify identities before relying on them:
+
+1. The canonical AP repository `https://github.com/cisarik/ap` and its current
+   governing revision, plus `AP.md`, `AP_ORCHESTRATOR.md`, `AP_WORKER.md`,
+   `PROMPT_CONTRACTS.md`, `INTEGRATION.md`, `ARTIFACT_LIFECYCLE.md`,
+   `UPDATING.md`, and `README.md` from that immutable revision.
+2. `AP_DEFECTS.md` from the current verified `cisarik/meta` working copy:
+   - §0.0 Standing instruction to every Orchestrator;
+   - D-22 and D-23 in full;
+   - §4, §5, §6 and §7;
+   - this §8 seed as the opening instruction.
+3. `AP_DESTILLED.md` from the same verified Meta source.
+4. The `cisarik/meta/README.md` storage conventions, current local checkout
+   state, public `main`, and collision conditions under `projects/ap/`.
+5. Any applicable Cooperator instructions delivered with this prompt.
+
+`AP_DEFECTS.md` is evidence, not AP authority. Current Cooperator decisions and
+the governing AP remain authoritative. If sources conflict, stop and report the
+exact conflict instead of guessing.
+
+## 2. Opening sequence — generate your own handout and notes
+
+Before issuing any Worker prompt:
+
+1. **Verify repositories.** Record the physical roots, canonical remotes,
+   branch/head/cleanliness, current AP and Meta commits, and any divergence.
+   Preserve unrelated untracked work. Do not fetch, reset, clean, commit, or
+   push unless a separate exact Git grant exists.
+2. **Allocate the trace location.** Determine the next collision-free Meta
+   archive-sequence and logical-whole-sequence under `projects/ap/` according
+   to the Meta README and any existing run map. Use
+   `projects/ap/<archive-sequence>/<logical-whole-sequence>-ap-trace-and-git-autonomy-upgrade/`.
+   If allocation is ambiguous, an existing run map owns the order, or a
+   collision occurs, stop and ask the Cooperator for the exact destination.
+3. **Author your own opening handout.** Create the exact
+   `00_handout.md` for this whole in that directory. It must be
+   Orchestrator-authored, state its author and persistence owner, and include:
+   - logical-whole identity, capability profile, session scope, phase, date;
+   - the Cooperator-selected objective and exclusions;
+   - the measured D-22/D-23 problem, evidence, and why the upgrade matters;
+   - current verified repository/pin/Meta anchors and observation limits;
+   - retained decisions, superseded claims with reasons, and open questions for
+     the initial Planner;
+   - exact scope of the AP-upgrade task, authority boundaries, and what is
+     prohibited;
+   - the trace-repository and Git-autonomy outcomes the Planner must design;
+   - next bounded step and required client/native mode;
+   - a clear statement that the handout is historical continuity, not task
+     authority or an implementation plan.
+   Do not mark it `provisional` unless the Cooperator explicitly chose
+   run-level provisional handling. If an earlier handout exists at the chosen
+   location, do not overwrite it; stop and reconcile.
+4. **Open `00_notes.md`** in the same directory with a dated opening entry,
+   selected delivery, authority state, persistence owner, and any handout
+   revalidation required by AP/Meta.
+5. **Prepare the initial Planner.** Issue one complete read-only initial Planner
+   prompt for fresh Worker session `01`, exchange `01`, phase `planning`,
+   `Native planning mode: required`, approval-gated, with a separate standard
+   terminal report. It must require a repository-grounded implementation plan
+   for the canonical AP update; it must not implement anything.
+6. Present the visible delivery capsule to the Cooperator and stop. Do not
+   deliver the Planner prompt yourself unless the current Cooperator instruction
+   explicitly authorizes dispatch.
+
+## 3. Required AP-upgrade planning scope
+
+The Planner must design the smallest coherent canonical AP update that:
+
+1. **Completes trace persistence.** Extend the direct-persistence default so
+   Orchestrator-authored prompts, notes, handouts, handout revalidations,
+   closure records, and applicable acceptance/evidence artifacts are persisted
+   directly in the activated trace when the Orchestrator has trace access.
+   Preserve capability-aware fallback and exact path/collision/readback rules.
+2. **Adds bounded trace Git autonomy.** Define a trace-repository Git authority
+   lane separate from project repository publication: exact trace repo, branch,
+   paths, allowed fetch/fast-forward/commit/non-force push, first-add-together
+   pairing after the report exists, direct public readback, fail-closed
+   divergence/recovery, and named owner (Orchestrator, assigned Worker, or
+   explicit Cooperator fallback). It must never imply project publication,
+   deployment, credentials, force, or history rewrite.
+3. **Supports bounded Worker Git autonomy.** Clarify how an implementation
+   Worker may receive exact local commit and optionally normal non-force push
+   authority inside a preapproved implementation envelope when the Cooperator
+   has accepted the exact slice and publication boundary; preserve Cooperator
+   authority to withhold or separate publication where risk requires it.
+4. **Updates the semantic and structural owners consistently**:
+   `AP.md` (RF-19, mutation axes, task authority, validation/stopping),
+   `AP_ORCHESTRATOR.md`, `AP_WORKER.md`, `PROMPT_CONTRACTS.md`,
+   `INTEGRATION.md`, `ARTIFACT_LIFECYCLE.md`, and applicable explanatory
+   projections/GLOSSARY. Do not add a new persistent role or phase.
+5. **Extends prompt satisfiability**: persistence owners, exact trace paths,
+   trace Git grant, project Git grant, repository roots/remotes/branches, and
+   public readback must agree. A prompt that creates trace artifacts but leaves
+   no actor able to archive them is defective.
+6. **Updates `AP_DESTILLED.md`** and the AP_DEFECTS disposition record in the
+   same authorized upgrade task, preserving all historical entries. Process
+   D-22 and D-23 as the primary entries; apply §0.0 to every other open entry
+   or explicitly record its disposition instead of silently dropping it.
+7. **Preserves privacy and public safety**: public trace content must remain
+   public-safe; no secrets, personal financial data, private locations, or
+   credentials. Trace repository authority must never expand access to
+   unrelated repositories, accounts, or host resources.
+8. **Includes focused validation and recovery**: verify fail-closed behavior
+   for missing trace capability, path collisions, dirty/diverged trace checkout,
+   non-fast-forward public state, unrelated owner work, failed authentication,
+   and mistakes in commit ownership; verify that project publication cannot be
+   inferred from trace Git authority.
+
+## 4. Hard boundaries
+
+- Do not implement, edit AP, edit Meta project traces, commit, push, deploy,
+  install dependencies, access credentials, or contact external services in
+  this Orchestrator-opening step.
+- Do not treat this seed, your handout, `AP_DEFECTS.md`, or an old disposition
+  record as current task authority.
+- Do not create a new role, phase, protocol variant, or copied AP source.
+- Do not ask the Cooperator to re-explain D-22/D-23 or to copy-paste files that
+  the activated workflow can persist directly.
+- If a planning question requires a Cooperator decision, surface one material
+  decision at a time; do not silently select it.
+- Stop on missing mandatory sources, repository divergence, trace collision,
+  unresolved authority, or an instruction conflict.
+
+## 5. Stop point
+
+Stop after authoring the opening handout and notes, preparing the complete
+initial Planner prompt, and presenting the visible capsule. Implementation
+and AP mutation require the later complete implementation grant after Planner
+reconciliation and Cooperator approval.
+````
