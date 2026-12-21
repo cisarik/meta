@@ -92,9 +92,15 @@ project, acceptance, publication, deployment, production, or closure
 authority. Exact file preparation under a named grant is distinct from Git
 archival: a new prompt/report pair is first added together in one commit only
 after the report exists. The configured delivery record and positive grant name
-prompt/report persisters and Git ownership; in ChatOrchestrator workflows Meta
-Git operations belong to the Cooperator. Historical first-add mismatches remain
-history and require explicit prospective reconciliation, not silent rewriting.
+prompt/report persisters and Git ownership. Under governing AP `d7023cf`, in
+ChatOrchestrator workflows Meta Git operations belong to the Cooperator. That
+sentence is indexed to its pin. Trace Git delegation and its limits belong to
+RF-19, so apply the RF-19 of the AP revision that governs the exchange.
+`AP_DESTILLED.md` §0.2 and §19 describe one later local AP candidate, not yet
+accepted or published, under which the Cooperator executes unless it explicitly
+delegates one transaction to a capable Worker with access to this checkout.
+Historical first-add mismatches remain history and require explicit prospective
+reconciliation, not silent rewriting.
 
 ## Run Maps and Provisional Handouts
 
@@ -125,3 +131,9 @@ evidence.
 
 Repository layout is Meta-local implementation policy and must not be promoted
 to universal AP semantics merely because Meta is an AP trace implementation.
+
+`AP_DESTILLED.md` and `AP_DEFECTS.md` index their guidance to a named AP
+revision. A passage that describes an AP candidate, rather than a governing
+pin, is evidence about that candidate. It governs no exchange, grants no Git
+authority and changes no Meta convention until the candidate is accepted,
+published and pinned by the consumer of that exchange.

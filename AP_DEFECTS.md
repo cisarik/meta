@@ -2453,3 +2453,108 @@ initial Planner prompt, and presenting the visible capsule. Implementation
 and AP mutation require the later complete implementation grant after Planner
 reconciliation and Cooperator approval.
 ````
+
+---
+
+## 9. Disposition record — AP candidate `4adae51b` (ADR-0027)
+
+```text
+Logical whole    ap-trace-and-git-autonomy-upgrade, Meta projects/ap/11, first whole
+Date             2026-12-21
+AP candidate     4adae51bfc9e1aaf12a8b1f14e0a69db306c2f8d  local main of cisarik/ap; not published
+Parent chain     4adae51b, sole parent fbae565a6899e4aa81a9961924506e6d6a402973, sole parent
+                 d7023cf037f6d17885c3ede5c04812c61640da50, the governing pin
+Acceptance       none; fresh independent acceptance of the exact candidate is pending
+Publication      none; AP publication, Meta publication and consumer pins are separate decisions
+Entries          25 historical identities: D-01..D-23 plus D-03b and D-17b; none dropped
+```
+
+This section is evidence, not task authority. It records how one AP upgrade
+disposed of the seven entries still open after §7, as §0.0 and §6.1 require.
+The bodies above and all of §7 are unchanged. Anchors and headings are the
+durable keys; any line number is at `4adae51b`.
+
+**Activation snapshot.** The whole opened on 2026-12-21 against AP
+`d7023cf037f6d17885c3ede5c04812c61640da50` and Meta
+`932e3e2017ac5e26dc338e4f243a45ba7da97eb3`. Its opening notes recorded D-22
+and D-23 as the primary observations, the five §7 carry-forwards with their
+owners, and no declared RF-09 ledger at the AP root.
+
+**Evidence revisions.** A fresh Planner froze the design in that whole's
+`01_report_00.md`, plan §§2–7. A separate E3 preflight, `01_report_01.md`,
+fixed a 14-path allowlist. One Worker implemented it as local commit
+`fbae565a` (`02_report_00.md`), then corrected one confirmed finding as local
+commit `4adae51b` (`02_report_01.md`): §15 and the Fresh Implementation Worker
+output had required a commit from a Worker granted staging only. The
+Cooperator approved the design at three decisions: trace ownership, project
+Git and archival readiness. All of this evidence is non-independent.
+
+**Review coverage.** The candidate changes 14 AP paths: 13 modifications and
+the new ADR-0027, status *Implementation candidate*. Heading outlines are
+identical to the governing pin apart from one new FAQ question. AP.md owns the
+meaning in RF-02, RF-03, RF-12, RF-19 and §§5, 7, 9, 13–15, 18 and 19.
+`PROMPT_CONTRACTS.md` owns the spellings, including the three activated rows
+`Persistence basis`, `Trace Git authority` and `Trace Git receipt`. The three
+mutation axes, P1–P5, the report header, the coordinates and both `Archival`
+values are unchanged. ADR-0022, ADR-0023 and ADR-0026 are untouched.
+
+**Decisions and dispositions.**
+
+```text
+accept, implemented in the local candidate only     2   D-22 D-23
+carry-forward                                      5   D-02 D-03b D-04 D-11 D-12
+unchanged from §7                                 18   D-01 D-03 D-05 D-06 D-07 D-08 D-09 D-10 D-13
+                                                      D-14 D-15 D-16 D-17 D-17b D-18 D-19 D-20 D-21
+total                                             25
+```
+
+- **D-22 — accept; implemented in the local AP candidate only.**
+  - Owner: AP maintainers.
+  - AP owner: `AP.md#direct-persistence-of-trace-artifacts` (RF-19); `PROMPT_CONTRACTS.md` Cooperator Delivery and Trace Destination Record, row `Persistence basis`.
+  - Evidence: at `d7023cf` the direct-write default covered only the Worker's report. At `4adae51b` a capable Orchestrator with an exact path grant directly persists its own prompts, notes entries, handouts and authored evidence. Relay needs a recorded missing capability or an explicit Cooperator selection.
+  - Proposed change: the body's delivery-record additions are expressed by the activated row `Persistence basis`. The Worker report default is unchanged.
+- **D-23 — accept with one bounded exception; implemented in the local AP candidate only.**
+  - Owner: AP maintainers.
+  - AP owner: `AP.md#trace-git-authority` and `AP.md#worker-archival-exception` (RF-19); `AP.md` 5. Task Authority; `AP.md` 9. Git and Remote Safety; `PROMPT_CONTRACTS.md` rows `Trace Git authority` and `Trace Git receipt`.
+  - Evidence: at `d7023cf`, RF-19 assigned trace Git actions to the Cooperator in ChatOrchestrator workflows, and no lane separated trace Git from project Git. At `4adae51b` a Git-backed exchange needs a capable executor and an exact conditional grant before issuance; the Cooperator executes unless it delegates one transaction; a separate receipt reports the result; each Git grant binds one repository.
+  - The exception: a separately granted capable Worker outside planning and independent review may archive its own completed pair after freezing and verifying its report and before its terminal notice. It is unavailable after a prerequisite stop, under uncertain write capability, when saving counts as terminal submission, or when archival success would decide the task verdict. The report never contains its own commit identifier.
+  - Proposed change: the body's `Trace Git publication owner` field was not adopted. The existing `Git publication owner` names the executor, and the two activated rows carry the grant and the receipt. The body's item 5 is implemented so that a project slice ends at its last granted stage and a withheld push never requires a commit.
+- **D-02 — carry-forward.**
+  - Owner: AP maintainers.
+  - Reason: report volume still needs comparison with real delivery failures. ADR-0023's rejection of a universal word cap stands. This whole produced no measurement.
+  - Proposed change: none.
+- **D-12 — carry-forward.**
+  - Owner: AP maintainers, together with D-02.
+  - Reason: tier-sensitive report shape remains unproven; this whole's reports kept the compact core.
+  - Proposed change: none.
+- **D-03b — carry-forward (consumer-owned).**
+  - Owner: the consuming project's rule owners.
+  - Reason: the scope of a project standing condition belongs to the project. No new evidence; AP §12 still requires the applicability review.
+  - Proposed change: none.
+- **D-04 — carry-forward.**
+  - Owner: AP maintainers.
+  - Reason: two different questions stay open. §5 above gives a second witness for the coverage rule, which §14 already provides. §7's narrower question, whether a mandatory enumeration field is justified, still has one witness; this whole's comparison added none.
+  - Proposed change: none.
+- **D-11 — carry-forward (deferred).**
+  - Owner: AP maintainers, under ADR-0023's deferral.
+  - Reason: the in-band amendment stays deferred. This whole corrected its one confirmed finding with a complete renewed grant to the current Worker, the route ADR-0023 names. Changed assumptions and concurrent effects still require re-gating.
+  - Proposed change: none.
+
+The 18 other §7 dispositions are unchanged and are not restated. This section
+is cross-project evidence. It is not a declared RF-09 ledger, it creates none,
+and any ledger a consumer later declares is reconciled through that
+declaration before closure.
+
+**Open limitations.**
+
+- The candidate is a local, unpublished commit without independent acceptance.
+  Acceptance, AP publication, Meta publication and each consumer pin remain
+  separate decisions and grants.
+- Nothing here governs an exchange issued under AP `d7023cf`. Historical
+  artifacts keep their governing pin.
+- Reduced manual file and Git work is unmeasured. No saving is claimed.
+- Archival of the whole that produced this candidate was still on hold when
+  this section was written.
+- The Meta source change that added this section is unpublished history on its
+  own branch. A later trace push from that branch would carry it among the
+  newly reachable commits and needs its own approval.

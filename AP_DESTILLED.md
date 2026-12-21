@@ -146,6 +146,80 @@ File sizes at `d7023cf`: `AP.md` 3272 lines, `AP_ORCHESTRATOR.md` 594,
 before quoting a line above, check `git -C <consumer> rev-parse HEAD:.ap`; if it
 is not `d7023cf`, use the anchor or heading and re-count.
 
+### 0.2 Measured after the pin — AP candidate `4adae51b` (2026-12-21)
+
+§1–§18 stay indexed to `9c5cc44`, `73e20ef` and `d7023cf` and remain the
+historical record for those pins. This subsection and §19 name one **local,
+unpublished AP candidate**. It is not independently accepted, published or
+adopted, and it governs no exchange. AP `d7023cf` governs until a consumer pins
+an accepted successor. Measured on 2026-12-21 in the AP checkout:
+
+```text
+cisarik/ap  local main  4adae51bfc9e1aaf12a8b1f14e0a69db306c2f8d  docs: make project commits conditional on explicit authority
+                        fbae565a6899e4aa81a9961924506e6d6a402973  docs: separate trace persistence and bounded Git authority
+                        d7023cf037f6d17885c3ede5c04812c61640da50  governing pin; local origin/main unchanged
+```
+
+The candidate changes 14 AP paths: 13 modifications and the new ADR-0027,
+status *Implementation candidate*. Its heading outlines are identical to the
+governing pin apart from one new FAQ question, so every heading cited in
+§1–§18 still resolves. The anchor or heading is the durable key; the line is
+its line at `4adae51b`:
+
+```text
+anchor or heading                              owner                       line  subject
+AP.md#direct-persistence-of-trace-artifacts    RF-19                        561  a capable Orchestrator persists its own trace artifacts
+AP.md#trace-git-authority                      RF-19                        590  trace Git grant, ordered transaction, separate receipt
+AP.md#worker-archival-exception                RF-19                        652  the narrow Worker archival exception and its exclusions
+AP.md#mutation-axes                            AP §5                       1491  three axes; project and trace Git grants never transfer
+AP.md 5. Task Authority                        AP §5                       1427  project Git stages named individually; stopping point
+AP.md#prompt-satisfiability-check              AP §7                       1938  four comparisons cover executors, repositories, archival routes
+AP.md 9. Git and Remote Safety                 AP §9                       2061  each Git grant binds one repository
+AP.md 15. Fresh-Slice Implementation           AP §15                      3144  a slice ends at its last granted stage
+PROMPT_CONTRACTS.md  Mutation Axes Record                                   446  project versus trace Git scope
+PROMPT_CONTRACTS.md  Cooperator Delivery and Trace Destination Record
+                                                                            887  three activated rows: Persistence basis, Trace Git authority,
+                                                                                 Trace Git receipt
+docs/adr/0027-trace-persistence-and-bounded-git-authority.md
+```
+
+File sizes at `4adae51b`: `AP.md` 3438 lines, `AP_ORCHESTRATOR.md` 609,
+`AP_WORKER.md` 357, `PROMPT_CONTRACTS.md` 2823. The §0.1 staleness rule applies:
+before quoting a line above, check the consumer's `.ap` pin; if it is not
+`4adae51b`, use the anchor or heading and re-count.
+
+**Where the older text below no longer applies.** Nothing is rewritten. Read
+the owner instead, and note which revision made the change:
+
+```text
+READ HERE          IT DESCRIBES                        READ INSTEAD
+§5.2, §9           the 9c5cc44 fallback for the       AP §3 Orchestration Planning and Implementation Planning,
+                   initial Planner: without native     already governing at d7023cf. A new whole starts with a
+                   Plan mode, reissue as not-used      Planner in session 01 and native planning enabled. An
+                   with prompt-level read-only         unavailable mode needs a suitable client, not a
+                   planning authority                  prompt-level substitute
+§9                 eleven report items                 PROMPT_CONTRACTS.md Worker Report Header, already governing
+                                                      at d7023cf: twelve items. The twelfth is the Orchestration
+                                                      critique
+§5.3               trace filenames                    unchanged at both revisions: the RF-19 grammar and the
+                                                      Meta README
+§5.4, §16,         the d7023cf default: the Worker    The default stands at the candidate. Only the candidate
+§17.3, §17.6       writes its report and never        adds AP.md#worker-archival-exception, described in §19.
+                   commits its own pair               Under d7023cf there is no such exception
+§6                 planning budget                    unchanged at both revisions: Planning Budget and Expiry,
+                                                      including the completion route for a missing report file
+§8, §17.7          three mutation axes                The three axes are unchanged. At the candidate Git
+                                                      authority covers the project repository only, trace Git
+                                                      archival uses Trace Git authority, and a Git-backed pair
+                                                      needs an executable archival route before issuance
+§17.8              standing ledger duty               unchanged. AP_DEFECTS.md §9 records the candidate's
+                                                      dispositions. It is cross-project evidence, not a
+                                                      declared RF-09 ledger
+§18                run-scoped orchestration           unchanged by the candidate
+```
+
+§19 states what the candidate would add.
+
 ---
 
 ## 1. AP in one page
@@ -1377,3 +1451,111 @@ revalidation record are in §16 and in the Meta `README.md`. ADR-0026, section
 Rejected Alternatives, rejects a fourth persistent role, an access-profile
 value, "Master" as the structural value and a numeric rolling horizon, and
 defers a new prompt-engineering pattern until recurring evidence exists.
+
+---
+
+## 19. Trace persistence and bounded Git authority — AP candidate `4adae51b` (ADR-0027)
+
+Pointers only; nothing here is new semantics. Nothing here governs an exchange
+until the candidate is independently accepted, published and pinned. Until then
+the governing pin applies, including its rule that the Cooperator owns trace Git
+actions in ChatOrchestrator workflows. AP.md owns each rule and
+`PROMPT_CONTRACTS.md` owns each spelling, both at `4adae51b`.
+
+```text
+OWN FILES     A capable author persists the artifacts it is authorized to write:
+              the Orchestrator its exact issued prompts, append-once notes entries,
+              handouts and authored evidence; a handout's actual author that
+              handout; the assigned Worker its terminal report, which stays the
+              default. Every write needs its exact path grant, containment,
+              collision and predecessor checks, public-safe content and full
+              readback. An existing report, even an empty one, blocks creation.
+              Relay is the exception and names its basis: a recorded missing
+              capability or an explicit Cooperator selection. A persister never
+              revises authorship. Authority expiry ends persistence; it never
+              renews it.
+                AP.md#direct-persistence-of-trace-artifacts
+                AP.md#direct-write-report-persistence
+
+OWNERS        Trace archival owner names who coordinates archival. Git publication
+              owner names the single executor of one trace transaction. Naming
+              either grants no write, stage, commit or push.
+                PROMPT_CONTRACTS.md Cooperator Delivery and Trace Destination Record
+
+ARCHIVAL      Before issuing a Git-backed exchange, secure a capable executor and
+              an exact conditional trace Git grant. The grant takes effect for
+              archival only after the outcome is verified. Without that route,
+              hold issuance or choose a permitted non-Git route explicitly. A
+              capable direct Orchestrator is the preferred executor. The
+              Cooperator may retain execution or serve as the fallback, and in
+              ChatOrchestrator workflows executes unless it explicitly delegates
+              one transaction to a capable Worker with access to the designated
+              trace checkout. An inspection clone is never the trace working copy.
+                AP.md#trace-git-authority
+
+TRANSACTION   One transaction: clean index and only permitted preparations; verify
+              the exact prompt and its completed companion; stage literal paths
+              and inspect the complete staged set; create one ordinary commit in
+              which both previously absent paths share one unique first-add
+              commit; push only when separately granted, after comparing the
+              directly observed destination ref and inspecting every newly
+              reachable commit; verify ref and content directly. A local-only
+              commit supports no public claim. Unrelated owner work, an
+              unexplained remainder, an active operation or a lock stops the
+              transaction without recovery mutation.
+                AP.md#trace-git-authority
+
+RECEIPT       The archival result is a separate receipt outside the paired report:
+              executor, transaction, stage reached, first-add evidence, push
+              disposition, verification and limits. A report never contains its
+              own archival commit identifier. When a commit exists and its
+              receipt is missing, an authorized actor verifies that commit and
+              recovers the receipt. Nobody recommits, rewrites the report or
+              substitutes an interruption.
+                AP.md#trace-git-authority
+
+EXCEPTION     The default is unchanged: the Worker submits its verified report,
+              its authority expires, and the Orchestrator archives later under
+              its own grant. The candidate adds one exception. The grant must
+              name the exact current transaction, and the Worker must be outside
+              planning and independent review. It freezes the report, verifies
+              the complete saved file, performs the bounded transaction while
+              its authority is live, and returns the receipt before its terminal
+              notice. The report leaves its own archival result pending. The
+              exception is unavailable after a prerequisite stop, under uncertain
+              write capability, when saving counts as terminal submission, or
+              when archival success would decide the task verdict.
+                AP.md#worker-archival-exception
+
+ROWS          Three delivery-record rows are activated only when named. An issued
+              row holds one concrete value and grants nothing.
+                Persistence basis   author, destination, observed capability and
+                                    direct or relay reason, per applicable artifact
+                Trace Git authority  a separate grant reference names an
+                                    independently authorized executor and conveys
+                                    no permission to its reader; an exact current
+                                    transaction is issued only to the executing
+                                    Worker
+                Trace Git receipt   the separate receipt above
+              P1–P5 are retained and now also cover the Orchestrator's prompt.
+              Archival: wait-for-report is a prerequisite condition; allow-now
+              requires an already verified outcome. Neither value grants Git.
+                PROMPT_CONTRACTS.md Cooperator Delivery and Trace Destination Record
+
+PROJECT GIT   A project Git grant and a trace Git grant each bind one repository,
+              and neither reaches the other. File persistence is separate from
+              both. A project edit may end at a verified working diff, at
+              verified exact index contents, or at one expressly granted local
+              commit with its exact paths, subject and expected parent. A
+              profile, an output expectation or a withheld push never requires or
+              authorizes a commit. A normal push needs its own explicit
+              destination, publication decision, host/remote and network
+              authority, gates and direct verification.
+                AP.md 5. Task Authority
+                AP.md 9. Git and Remote Safety
+
+NOT PROVEN    Independent acceptance, AP publication, publication of these Meta
+              documents, consumer adoption and any measured saving are all
+              unproven. AP_DEFECTS.md §9 records the dispositions at this
+              candidate. ADR-0027 is the design record.
+```
