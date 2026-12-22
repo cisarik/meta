@@ -451,3 +451,43 @@ continues to govern this exchange. Meta publication remains separate.
 
 Prepared prompt SHA-256 is `e095e77770b479165bbe1606bbed80c210204b80469fc2129662607e8615c4c1`.
 Delivery, push and publication verification remain unconfirmed.
+
+## 2026-12-22 · AP publication 05/01 and final Meta reconciliation
+
+I verified the saved [05/01 report](05_report_00.md), its issued
+coordinates and both AP commits. Its 19,551 bytes have SHA-256
+`be9e66840f2227024aa07271098230afcc9b646a4b9aed4fd7dd804c570e7ebe`.
+Worker 05 reported one normal push. The local tracking reflog corroborates
+the update. Anonymous Git reads at 12:33:13 and 12:33:18 UTC returned
+`4adae51bfc9e1aaf12a8b1f14e0a69db306c2f8d` on AP main. The public
+commit objects, trees and all 42 files at each revision matched local Git.
+The 42 files exclude two directory entries. The prompt hash identifies
+the prepared file. The Worker compared manual delivery structurally.
+Its report is the evidence for the push procedure and client settings.
+
+Phase-qualified result: publication-PASS
+Result artifact or commit: AP 4adae51bfc9e1aaf12a8b1f14e0a69db306c2f8d
+Result evidence: 05/01, direct GitHub ref, commit, tree and immutable content comparisons
+Logical-whole closure: not-closed
+
+**Critique.** The synthetic pre-push test needs an explicit input source
+on the observed Git 2.55.0. I verified the process-local check with
+`git hook run --to-stdin=/dev/stdin`, one allowed row and nine denials.
+The LEAD about confusing a file digest with proof of manual delivery is
+addressed by the distinction above. Authorship follows each file. The
+Orchestrator wrote the handout, notes and prompts. Workers wrote reports.
+
+**Meta.** The Cooperator reported Meta published and asked me to publish
+the remaining work and continue. Public main already contained the
+accepted three-document commit and all seven complete exchanges. No
+06/01 publication assignment was issued. Neither an earlier push actor
+nor an intermediate public ref is inferred. See [the final record](01_closure.md)
+for exact commits and the two other-project changes already in history.
+
+I limited this instruction to one final trace commit on `cisarik/meta`
+main with parent `76eff764089c67ee16e3803608a0b4e747768f0e`,
+subject `docs: record publication and close the AP trace and Git upgrade`,
+this append and `01_closure.md` only. Require a clean starting checkout,
+that exact public predecessor, one normal fast-forward push and direct
+readback. No source, consumer or other-project edits. The receipt belongs
+outside these frozen records. This is the last entry.
