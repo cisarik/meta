@@ -84,3 +84,23 @@ Persistence and custody: COOPERATOR; preserve existing entries.
 - Remote still empty. Evidence: COOPERATOR terminal readback.
 - Acceptance-PASS for content and message correction.
   Publication and public verification pending; whole not closed.
+
+
+## 2026-12-23 — Publication and trace reconciliation
+
+- COOPERATOR published accepted APSkills commit:
+  ef39010be0232f10ffab5af377ec311fc5ab5183.
+- ORCHESTRATOR independently verified public main and a fresh
+  recursive clone: exact tree f150aafdc25c091d12983193dc81c1cf1027a150,
+  four entries, exact governing AP pin, strict doctor PASS (stable),
+  clean project and submodule. Temporary clone removed.
+- Publication-PASS. No active project mutation.
+- Meta d67b5362a71698145ee04c864c45d4734ed6f1a0 first added
+  02_report_00.md without its prompt. Preserve that historical
+  discrepancy; no history rewriting. Delayed prompt archival
+  is prospective reconciliation, not atomic first-add evidence.
+- The archived 02/01 report's heading differs from the mandatory
+  Markdown header. Preserve it as received; its technical evidence
+  was reconciled with independently verified repository state.
+- Archive missing 02/01 prompt and both 02/02 artifacts; preserve
+  the BLOCKED result. No renewed Worker authority.
