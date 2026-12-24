@@ -427,3 +427,66 @@ Stage only those literal paths. Inspect the entire path set, modes, patch and bl
 Verify both trees, parent lists, subjects, first additions and all newly reachable commits. Require exactly these two commits above the public predecessor. Only advance local main to the verified merge from the named start. Recheck the public predecessor immediately before a normal non-force push of the exact merge to origin refs/heads/main. Verify direct public ref equality and all three committed files, then return a separate receipt. Stop on any drift, unexpected change, collision, conflict, failed check or missing evidence. Preserve existing work. No project Git write, fetch, broad staging, rewriting, force, configuration or credential changes or standing rights.
 
 12/01 prompt SHA-256 4f41c24bc04dcd2a45095492d7c984b277f7885849a1c83d12f50f329651cd37
+
+## 2026-12-23 — Reconciliation and receipt for 12/01
+
+The direct Orchestrator verified the local prompt SHA-256 `4f41c24bc04dcd2a45095492d7c984b277f7885849a1c83d12f50f329651cd37`, its exact opening notes SHA-256 `b3df425a802b2cfae71e016d87d2d4971810c2928fb1d8692ef62950681133fb` and the terminal report SHA-256 `c5b95161a50bc4a52f6f368bf284e9b7a9d0b5a7ef7e825b64fac5eb4940e03b`. The report matches the issued coordinates, baseline, AP pin, delivery checksums and candidate. It is the sole report for 12/01. Preserve it exactly. No interruption or substitute is appropriate.
+
+The prompt requested Grok 4.7 in Cursor. The Worker reports that after a chat pause Michal selected Claude Opus 5.6 in Grok Build before edits in the same session. The Worker also describes interpreting a chat instruction to leave concurrent APSkills work alone when delivering the report. Michal identified the parallel work as another agent's activity and authorized leaving unrelated untracked APSkills files untouched. The route and session account are the Worker's statements. The Orchestrator did not independently verify the backend, reasoning setting or chat sequence. None of those claims supplies independent acceptance or changes the historical prompt.
+
+Project main and the direct public ref matched `227826c5489b6bd63d72d5a8961429e8f055388d`. The clean detached AP checkout matched the recorded and indexed pin `4adae51bfc9e1aaf12a8b1f14e0a69db306c2f8d`. All thirteen working files match the report. Relative to the 11/01 manifest only `tests/browser.mjs` changed, to SHA-256 `ef870fb3a0fe8900dc2ada4469d84f49475bb9b171d1735e2bd8689425ee6423`. The six tracked differences remain unstaged. The harness is still the only untracked project file. The project index is clean.
+
+The Worker reports 36 Rust tests passed, 32 comparisons, nine exact negative outcomes, five fault children, ten child-status checks and a single final success. The Worker reproduced a prior callback changing the volume page after a same-target reload. This demonstrates a mechanism for the 11/01 symptom. The exact timing of the earlier failure was not observed. The Worker reports rejecting three deliberate defects, including a shared-page variant that needed bounded termination. The two close values in the report match the synthetic fixture construction.
+
+The Orchestrator inspected scenario ownership and disposal at `tests/browser.mjs:854–912,1264–1316`, preservation of primary and cleanup failures at lines 60–74 and the common fault checks at lines 1534–1578 and 1796–1841. The ordinary comparison completes before terminal success at lines 2177–2191. This was source and identity review only. The Orchestrator ran no application, test suite or browser.
+
+Phase-qualified result: implementation-PASS
+Result artifact or commit: project 227826c5489b6bd63d72d5a8961429e8f055388d with the exact thirteen-file manifest in 12_report_00.md at Meta 907c019849f21a649b247a730b0f93db60bd8e58
+Result evidence: the bounded 12/01 correction, matched working files, source inspection and Worker validation described above
+Evidence posture: non-independent
+Logical-whole closure: not-closed
+
+### Archival of the verified pair
+
+Trace Git receipt: AA02-META-12-01 completed. The direct Orchestrator executed the authorized transaction on public cisarik/meta main. Michal expressly excepted the unrelated untracked APSkills paths. Eight were present during archival. Their path metadata was unchanged. No APSkills file content was inspected or staged. The real index was initially clean. Separate index preparation and complete staged verification covered only this directory's `00_notes.md`, `12_correction_00.md` and `12_report_00.md`. Path sets, modes, complete patches and blob bytes matched on both bases.
+
+Prompt first-add commit: 907c019849f21a649b247a730b0f93db60bd8e58
+Companion first-add commit: 907c019849f21a649b247a730b0f93db60bd8e58
+Outcome existed before archival: yes
+Atomic first archival: yes
+
+The ordinary commit has tree `61df2c37e77109dbc7614e635191f36c3063e129` and sole parent `d67b5362a71698145ee04c864c45d4734ed6f1a0`. The conflict-free merge `557db24543bed32cefe21448e6d5dde38102a4d8` has tree `774ddd8ea4148b2c6c7b84ccd72446d25089c853` with parents `e72f40daa496e2ec060d3ca7abb27db61afd62b9` and `907c019849f21a649b247a730b0f93db60bd8e58` in that order. The Ada tree matches the ordinary commit. The difference from the first parent is exactly the three verified paths. Only these two commits became reachable above the directly observed public predecessor. The normal push of the exact merge to origin refs/heads/main succeeded. Direct public ref and GitHub readback of all three files matched. No project Git write.
+
+### Separate Kraken accounting
+
+The five successful planning calls in `01_report_00.md` belong to 01/01. The 02/01 implementation ceiling was 20 actual attempts in that exchange. Michal previously confirmed an external report exists. Its exact accounting is missing from this whole's history and the supplied material. Neither the project commit nor later offline results establish any unused allowance. The ten simulated attempts in 12/01 are synthetic. The Worker reports zero actual provider calls and the Orchestrator made zero. For 13/01 the authorized count is zero. Recover the historical accounting separately, including attempted requests, retries and terminal outcomes, before allocating any live allowance. Native launch can itself initiate a request.
+
+## 2026-12-23 — Independent offline correction re-acceptance 13/01
+
+Development run: ada-trading-daemon-poc
+Logical whole identity: ada-accumulation-kraken-opentick
+Worker session ordinal: 13
+Worker exchange ordinal: 01
+Worker session profile: Fresh Independent Re-Audit
+Worker session target: fresh-worker-session
+Phase: Independent Audit
+Evidence tier: E3
+Primary fresh acceptances used: 1
+Automatic corrections used: 1
+Correction re-acceptance: full-fresh
+
+The Master recommended independent verification of the preserved candidate. Its coordination message confers no write authority. The Orchestrator found 13/01 available after 12/01 and selected the one full fresh re-acceptance because the corrected harness changes runtime isolation and verdict semantics. Keep the approved plan, all thirteen hashes, the original A–D claims and the prior browser recovery history. The primary audit was 08/01. Do not reopen planning, reset a budget or start another correction. Return a material failure or missing proof to the Orchestrator.
+
+Michal selected Grok 4.7 in a fresh independent Cursor conversation, Extra High, approximately 250k recommended context, Native Plan Mode OFF, manual Cooperator relay only. No prior implementation, correction or audit participation in that session. The Worker must demonstrate independence, native Rust and isolated Chrome capability before validation. Only reversible offline checks on the frozen candidate and delivery of its report are in scope. No project or Meta Git writes by the Worker, live execution, application launch, delegation or new test files.
+
+After successful independent offline acceptance, prioritize separately authorized native M1 WKWebView startup, shutdown and relaunch, in-memory verification of ADA/EUR and BTC/EUR at 1D and 4H against an independent live reference and Michal's ten visual checks. These remain open. No shipping or closure decision follows from this assignment alone.
+
+### Conditional trace transaction AA02-META-13-01
+
+On 2026-12-23 Michal authorized the direct Orchestrator to append this entry to `00_notes.md` and exclusively create `13_re-acceptance_00.md` under `projects/ada-accumulation/01/02-ada-accumulation-kraken-opentick`. The assigned Worker alone may prepare its terminal `13_report_00.md` under the exact prompt. Local file preparation is independent of Git execution. Untracked files under `projects/apskills/` are unrelated owner work explicitly left untouched. A synchronized APSkills-only successor permits local report delivery after containment and unchanged Ada checks. It does not move the archival parent.
+
+Only after verifying the genuine matching terminal report, Michal authorizes the direct Orchestrator to archive this one completed pair in public cisarik/meta at the verified physical `~/meta`, fetch and push origin `https://github.com/cisarik/meta`, branch main, destination refs/heads/main. Require local start, sole archival parent and directly observed public predecessor `557db24543bed32cefe21448e6d5dde38102a4d8`. Require a clean index, no active operations or locks and no unexpected changes except the explicit untracked APSkills exception. Preserve that work without reading contents. Use isolated index preparation as needed.
+
+Stage only the three literal paths in this directory, `00_notes.md`, `13_re-acceptance_00.md` and `13_report_00.md`. Inspect all staged paths, modes, full patch and blob bytes. Create one ordinary commit `Record Ada Accumulation 02 offline re-acceptance 13/01` with that exact sole parent. Verify subject, tree, content and the two companions' shared unique first addition. Recheck the public predecessor and require only this one newly reachable commit. Push the exact verified commit normally to origin refs/heads/main. Verify the direct public ref and read back all three committed files, then give a separate receipt. Stop on drift or failed checks. No extra paths, merge, force, rewriting, fetch, configuration changes, project Git writes or standing rights.
+
+13/01 prompt SHA-256 af16f140179f0ef8bb4d47f834ef3aaf8c81edfcae1de035fe9f6e02cc905b46
