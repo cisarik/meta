@@ -258,3 +258,43 @@ Handout disposition: adopted-with-corrections
 
 - The first RF-19 archival transaction stopped before any write, stage, commit or push because two versions of the 01/02 implementation prompt differed. The local 17,871-byte original SHA-256 c816e44e7a9a87ff4528b3dcff8cc3e1ac914bb8bd8cfb07a765cd308c2024f2 matches the earlier persistence record in these notes; the supplied Library copy (18,666 bytes, SHA-256 05f27ae408acdabb2b03328ab35e805fb206c84d6cd6e45d73a513bdb1e742f8) was a different rendering and is not adopted as the archived exchange. The actual implementation report records duplicated routing fields. ORCHESTRATOR selects the existing local original, with its historical formatting and discrepancies intact, subject to the archival executor's verification. No prompt replacement, historical reconstruction or new implementation grant.
 - The archival executor's first receipt could not establish continuity with Worker 04. Record actual executor/session rather than inventing continuity. Both mislocated duplicate handout/run-map files were byte-identical to their canonical counterparts and remain untracked and untouched. No authorization to publish or delete those duplicates or unrelated owner work.
+
+## 2026-12-24 — Final public readback and freeze
+
+Author: ORCHESTRATOR (ChatOrchestrator; temporary logical-whole scope)
+
+Status: closed
+Logical-whole closure: closed-by-ORCHESTRATOR
+Required preceding results: satisfied
+Cooperator-owned decisions: satisfied
+Residual-risk disposition: satisfied
+Upgrade-ledger reconciliation: complete
+Active mutation: none
+Closure actor: ORCHESTRATOR
+
+- Public APSkills main b89c95c8a64018e94fa35245cfe4c84b22c523a5,
+  tree 4828dc19ade5c4b7c6d77c5e8187860cc693d5ea, AP pin
+  4adae51bfc9e1aaf12a8b1f14e0a69db306c2f8d, verified independently.
+- Public Meta main afb77737fccd7f391074c62eec353e11c4ae88db,
+  tree 6c56b37085af5dfa50b595307ea24b6f2fa923a4. Direct cloned readback
+  of all 16 changed paths, exact SHA-256 hashes, archival parent
+  557db24543bed32cefe21448e6d5dde38102a4d8, and each first-add commit
+  independently verified again. All six prompt/report pairs were added
+  together after their actual terminal outcomes existed. The executor's
+  actual receipt and the original 01/02 prompt collision are reconciled.
+- All preceding planning, implementation, full fresh independent acceptance
+  and publication results are satisfied. Single correction budget consumed.
+  Stable-source limitation and historical fenced metadata deferral retained;
+  real production thresholds independently tested, later regression test
+  hardening remains a candidate. The git write-tree verification deviation is
+  disclosed and bounded. No declared upgrade ledger existed; all candidates
+  dispositioned in this closure and notes, with no ledger write. No separate
+  project closure signal string is declared; structured closure applies.
+- Closure record: 01_closure.md. This final entry supersedes the opening
+  Status: active as lifecycle state without modifying that historical line.
+  Freeze these notes at closure. Earlier bytes remain unchanged. Preserve
+  exact trace artifacts; no new Worker exchange, audit or correction.
+- Master ORCHESTRATOR resumes read-only development-run scope. Run map 02
+  becomes closed only on this closure evidence. Entries 03–05 remain
+  provisional; no successor selection or additional grant.
+
